@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tare — Coffee, measured.</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="visually-hidden" href="#top">Skip to content</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="#top" aria-label="Tare, home">
+        <svg viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="13" cy="13" r="11.5" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M6 13H20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M13 6V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span class="wordmark">Tare</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#menu">Menu</a>
+        <a href="#origins">Origins</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <div class="bar-actions">
+        <span class="locale">
+          <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M10 18s6-5.2 6-9.8A6 6 0 0 0 4 8.2C4 12.8 10 18 10 18Z" stroke="currentColor" stroke-width="1.4"/>
+            <circle cx="10" cy="8.2" r="2.1" stroke="currentColor" stroke-width="1.4"/>
+          </svg>
+          Arts District, Las Vegas
+        </span>
+        <a class="btn btn-line" href="#visit">Order ahead</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navPanel">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="nav-panel" id="navPanel">
+      <a href="#menu">Menu</a>
+      <a href="#origins">Origins</a>
+      <a href="#visit">Visit</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">Arts District · Las Vegas</p>
+        <h1>Coffee, <em>measured</em>.</h1>
+        <p class="lede">Three origins on pour today. Every cup is dialed in on the bar in front of you — dose, yield, and time written on the board, not hidden in the back.</p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#menu">See today's brews</a>
+          <a class="btn btn-ghost" href="#origins">Where the beans come from</a>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="assets/images/hero.jpg" alt="Milk being poured into a cup, forming latte art as it settles" />
+        <div class="spec-tag">18g <span>/</span> 36g <span>/</span> 27s</div>
+      </div>
+    </section>
+
+    <section class="menu" id="menu">
+      <div class="section-head">
+        <h2>Today's brews</h2>
+        <p>Pulled, poured, and logged this morning. Specs move with the lot — this is what's on the bar right now.</p>
+      </div>
+      <div class="menu-grid">
+        <article class="brew-card reveal">
+          <div class="brew-photo">
+            <img src="assets/images/card-cappuccino.jpg" alt="Top-down view of a cappuccino with leaf-shaped latte art" loading="lazy" />
+          </div>
+          <div class="brew-body">
+            <div class="brew-name-row"><h3>Cappuccino</h3><span class="price mono">$5.50</span></div>
+            <p class="origin">Yirgacheffe, Ethiopia · Washed</p>
+            <p class="notes">Bergamot, brown sugar, jasmine.</p>
+            <dl class="spec-row">
+              <div><dt>Dose</dt><dd>18g</dd></div>
+              <div><dt>Yield</dt><dd>36g</dd></div>
+              <div><dt>Time</dt><dd>27s</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="brew-card reveal">
+          <div class="brew-photo">
+            <img src="assets/images/card-pourover.jpg" alt="Coffee being poured over a filter cone brewer" loading="lazy" />
+          </div>
+          <div class="brew-body">
+            <div class="brew-name-row"><h3>Pour-Over</h3><span class="price mono">$6.00</span></div>
+            <p class="origin">Huila, Colombia · V60</p>
+            <p class="notes">Red apple, cane sugar, cacao nib.</p>
+            <dl class="spec-row">
+              <div><dt>Ratio</dt><dd>1:16</dd></div>
+              <div><dt>Water</dt><dd>94°C</dd></div>
+              <div><dt>Time</dt><dd>3:15</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="brew-card reveal">
+          <div class="brew-photo">
+            <img src="assets/images/card-iced.jpg" alt="Iced latte in a glass on a wooden counter" loading="lazy" />
+          </div>
+          <div class="brew-body">
+            <div class="brew-name-row"><h3>Iced Latte</h3><span class="price mono">$5.75</span></div>
+            <p class="origin">Cerrado, Brazil · Natural</p>
+            <p class="notes">Hazelnut, caramel, milk chocolate.</p>
+            <dl class="spec-row">
+              <div><dt>Dose</dt><dd>18g</dd></div>
+              <div><dt>Yield</dt><dd>40g</dd></div>
+              <div><dt>Time</dt><dd>25s</dd></div>
+            </dl>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="feature" id="feature">
+      <div class="feature-media">
+        <img src="assets/images/detail-espresso.jpg" alt="Espresso shot next to a moka pot filled with ground coffee and scattered beans" />
+        <span class="cupping-badge">84.5<small> pts</small></span>
+      </div>
+      <div class="feature-body">
+        <p class="eyebrow">Dial-in of the day</p>
+        <h2>Espresso — Nyeri, Kenya</h2>
+        <p class="origin">SL28 &amp; SL34 · Washed · 1,780m</p>
+        <p class="notes-lg">Blackcurrant, cane sugar, grapefruit pith. Bright and jammy up front, drinks fast, cleans up dry.</p>
+        <dl class="dial">
+          <div><dt>Dose</dt><dd>19g</dd></div>
+          <div><dt>Yield</dt><dd>38g</dd></div>
+          <div><dt>Time</dt><dd>29s</dd></div>
+        </dl>
+        <div class="size-select" role="group" aria-label="Shot size">
+          <button class="size-btn is-active" data-price="4.00">Single</button>
+          <button class="size-btn" data-price="5.50">Double</button>
+          <button class="size-btn" data-price="7.00">Triple</button>
+        </div>
+        <div class="order-row">
+          <div class="qty" role="group" aria-label="Quantity">
+            <button class="qty-btn" data-dir="-1" aria-label="Decrease quantity" type="button">−</button>
+            <span class="qty-value mono" id="qtyValue">1</span>
+            <button class="qty-btn" data-dir="1" aria-label="Increase quantity" type="button">+</button>
+          </div>
+          <button class="btn btn-solid btn-wide" id="addBtn" type="button">Add to order — <span id="lineTotal" class="mono">$4.00</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="origins" id="origins">
+      <div class="origins-overlay">
+        <p class="eyebrow">Sourcing</p>
+        <h2>We buy the lot, not the label.</h2>
+        <p class="origins-copy">Every bag arrives with its own lot sheet — farm, altitude, process, cupping score. If we can't get the sheet, it doesn't go on the bar.</p>
+        <div class="stat-row">
+          <div class="stat"><span class="stat-num mono">3</span><span class="stat-label">Origins pouring now</span></div>
+          <div class="stat"><span class="stat-num mono">1,780m</span><span class="stat-label">Highest lot this month</span></div>
+          <div class="stat"><span class="stat-num mono">≤72h</span><span class="stat-label">Rest before dial-in</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="visit">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="wordmark">Tare</span>
+        <p>Coffee, measured.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <p>1180 Casino Center Blvd<br>Arts District, Las Vegas, NV</p>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <dl class="hours">
+          <div><dt>Mon–Fri</dt><dd class="mono">6:30–18:00</dd></div>
+          <div><dt>Sat–Sun</dt><dd class="mono">7:30–17:00</dd></div>
+        </dl>
+      </div>
+      <div class="footer-col">
+        <h4>Follow</h4>
+        <p><a href="#">Instagram</a><br><a href="#">Notes from the bar</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Tare Coffee Bar</span>
+      <span>Las Vegas, NV</span>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
